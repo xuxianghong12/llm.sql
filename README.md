@@ -1,3 +1,5 @@
+
+
 <!--
  * @Author: xuxianghong12
  * @Date: 2026-04-13 19:05:39
@@ -25,7 +27,6 @@
 
 
 > 
-
 
 
 <h2 align="center">llm.sql: Bringing LLM Inference to Every Device</h2>
@@ -247,7 +248,6 @@ Given that the parameters for Qwen2.5-0.5B-INT8 exceed 261 MB, this feature exem
 
 
 
-
 ```bash
 # set the path
 EXPORT_DIR=/tmp/Qwen2.5-0.5B-Instruct-sqlite 
@@ -361,7 +361,7 @@ To enable seamless integration across diverse programming languages, `llm.sql` p
 - ✅ Python. Full support available, but only need `tokenizers`. 
 - 🚀 We plan to remove the `tokenizers` dependency of Python.
 - 🥚 C/C++. Currently in the Proof-of-Concept stage. 
-  - In its current state, they handles raw Token IDs for both input and output. Direct support for natural language strings is planned for the next phase.
+  - Current PoC demos cover raw Token ID input/output and string-prompt input/output via the `llm_tokenizer` SQLite extension.
   - Integration of granular performance profiling to monitor execution metrics directly within the C/C++ runtime.
 - 📅 Cross-Language Support. Native bindings for Go, Java, Rust, etc.
 
